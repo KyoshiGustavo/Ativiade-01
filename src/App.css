@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  background-color: #0D1B2A;
+  color: #E0E1DD;
+  font-family: Arial, sans-serif;
+}
+
+.app-container {
+  padding: 30px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.titulo {
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  color: #E0E1DD;
+  text-align: center;
+}
+
+.grid-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  background-color: #1B263B;
+  border: 1px solid #778DA9;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  width: 280px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.imagem-equip {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.nome-equip {
+  font-weight: bold;
+  font-size: 1.3rem;
+  margin: 12px 0 6px 0;
+  color: #E0E1DD;
+}
+
+.status {
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.status.operacao {
+  color: #2EC4B6;
+  background-color: rgba(46, 196, 182, 0.15);
+}
+
+.status.alerta {
+  color: #E63946;
+  background-color: rgba(230, 57, 70, 0.15);
+}
+
+.funcao {
+  font-style: italic;
+  margin-top: 5px;
+  text-align: left;
+  color: #778DA9;
+}
